@@ -1,0 +1,75 @@
+=== A: create
+OK!
+EVENTS:     [{"type":"CircleCreated","attrs":[{"key":"id","value":"1"},{"key":"organizer","value":"g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c"},{"key":"members","value":"3"},{"key":"amount","value":"1000000"}],"pkg_path":"gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2"},{"bytes_delta":5467,"fee_delta":{"denom":"ugnot","amount":546700},"pkg_path":"gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2"}]
+=== A: joins
+OK!
+OK!
+=== A: start
+OK!
+=== A round 1
+hoya OK!
+m2 OK!
+m3 OK!
+=== A round 2
+hoya OK!
+m2 OK!
+m3 OK!
+=== A round 3
+hoya OK!
+m2 OK!
+m3 OK!
+=== B: create (organizer last)
+OK!
+=== B: joins
+OK!
+OK!
+=== B: start
+OK!
+=== B round 1: two pay, m3 misses
+OK!
+OK!
+=== B: settle round 1 (anyone may call)
+OK!
+EVENTS:     [{"from":"g10h7hf7d2k88n2cq57wp6vk46hlzg0je96fdffs","to":"g15mrjv7rcghkhhl07c7s3zt8xpl3pw2wjenlc3t","coins":[{"denom":"ugnot","amount":2000000}]},{"type":"RoundSettled","attrs":[{"key":"id","value":"2"},{"key":"round","value":"1"},{"key":"recipient","value":"g15mrjv7rcghkhhl07c7s3zt8xpl3pw2wjenlc3t"},{"key":"pot","value":"2000000"},{"key":"missed","value":"1"}],"pkg_path":"gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2"},{"bytes_delta":1395,"fee_delta":{"denom":"ugnot","amount":139500},"pkg_path":"gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2"}]
+=== B round 2: wrong amount is rejected
+Data: this call must send exactly 1 GNOT (1000000 ugnot)
+Data: errors.FmtError{format:"this call must send exactly 1 GNOT (1000000 ugnot)", args:[]interface {}(nil)}
+=== B round 2: all three pay
+OK!
+OK!
+OK!
+=== B round 3
+OK!
+OK!
+OK!
+=== final home
+height: 0
+data: # Dure
+
+**Rotating savings circles, kept honest on-chain.**
+
+Every round each member puts in the same amount, and one member takes the whole pot. Next round it is the next person's turn, until everyone has had it once. It is the oldest savings product there is: 계 in Korea, 頼母子講 in Japan, tanda in Mexico, chit fund in India, susu in the Caribbean.
+
+What was always hard about it was trust — the circle had to be people who already know each other. On Gno.land the circle keeps its own books: who paid, who missed, who received, and when. All of it public and permanent, so a stranger can check your record before sitting in a circle with you.
+
+| Circles | Members | Paid out so far |
+|---|---|---|
+| 2 | 6 | 17 GNOT |
+
+## Circles
+
+| # | Circle | Members | Per round | Pot | Round | Status |
+|---|---|---|---|---|---|---|
+| 1 | [Friday Savers](:circle/1) | 3 | 1 GNOT | 3 GNOT | 3/3 | ✅ finished |
+| 2 | [Harbor Circle](:circle/2) | 3 | 1 GNOT | 3 GNOT | 3/3 | ✅ finished |
+
+## Member reputation
+
+Every round paid and missed is counted across all circles. Trust is rounds paid / rounds recorded.
+
+| Member | Circles | Paid | Missed | Trust |
+|---|---|---|---|---|
+| [`g1gqaajf…9s3c`](:member/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c) | 2 | 6 | 0 | reliable · 1000 |
+| [`g15mrjv7…lc3t`](:member/g15mrjv7rcghkhhl07c7s3zt8xpl3pw2wjenlc3t) | 2 | 6 | 0 | reliable · 1000 |
+| [`g1gmse8m…sqmy`](:member/g1gmse8mthz4qxlhj388ss3uc6j7lng5fyh3sqmy) | 2 | 5 | 1 | watch · 833 |
+
