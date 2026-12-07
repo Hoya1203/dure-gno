@@ -2,6 +2,8 @@
 
 **Rotating savings circles, kept honest on-chain.**
 
+[![Dure](docs/cover.png)](https://youtu.be/GejDW81vjcQ)
+
 Every round, each member of a circle puts in the same amount, and one member takes the whole pot. Next round it is the next person's turn, until everyone has had it once. It is the oldest savings product there is — 계 (gye) in Korea, 頼母子講 in Japan, tanda in Mexico, chit fund in India, susu in the Caribbean — and the only part that was ever hard was trust: the circle had to be people who already know each other.
 
 On Gno.land the circle keeps its own books. Contributions, the payout order, who received and who missed are public and permanent, so a stranger can decide whether to sit in a circle with you *before* the money moves.
@@ -10,7 +12,7 @@ On Gno.land the circle keeps its own books. Contributions, the payout order, who
 |---|---|
 | **Live deployment (Onyx testnet)** | https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2 |
 | **Rules package** | `gno.land/p/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/durecore` |
-| **Demo video** | (see the submission — 90 s walkthrough of the live realm) |
+| **Demo video** | [youtu.be/GejDW81vjcQ](https://youtu.be/GejDW81vjcQ) — 83 s walkthrough of the live realm |
 | **Example: everyone paid** | [`/v2:circle/1`](https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2:circle/1) — 3 members × 1 GNOT × 3 rounds |
 | **Example: one missed round** | [`/v2:circle/2`](https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2:circle/2) — settled after the deadline, defaulter recorded |
 
