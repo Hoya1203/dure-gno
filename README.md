@@ -13,6 +13,7 @@ On Gno.land the circle keeps its own books. Contributions, the payout order, who
 | **Live deployment (Onyx testnet)** | https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2 |
 | **Rules package** | `gno.land/p/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/durecore` |
 | **Demo video** | [youtu.be/GejDW81vjcQ](https://youtu.be/GejDW81vjcQ) — 83 s walkthrough of the live realm |
+| **Submission** | [dorahacks.io/build/53605](https://dorahacks.io/build/53605) (Gnome Tavern Hackathon, under review) |
 | **Example: everyone paid** | [`/v2:circle/1`](https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2:circle/1) — 3 members × 1 GNOT × 3 rounds |
 | **Example: one missed round** | [`/v2:circle/2`](https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2:circle/2) — settled after the deadline, defaulter recorded |
 
