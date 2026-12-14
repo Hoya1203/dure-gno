@@ -10,6 +10,8 @@ On Gno.land the circle keeps its own books. Contributions, the payout order, who
 
 | | |
 |---|---|
+| **Mainnet deployment (gnoland-1)** | `gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2` — deployed 2026-12-14, parked as inert until a Gno.land package approver enables it |
+| **Mainnet package** | `gno.land/p/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/durecore` |
 | **Live deployment (Onyx testnet)** | https://onyx.testnets.gno.land/r/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/dure/v2 |
 | **Rules package** | `gno.land/p/g1gqaajf07kxxh8p0z02hda2rk8rxkr7rnlj9s3c/durecore` |
 | **Demo video** | [youtu.be/GejDW81vjcQ](https://youtu.be/GejDW81vjcQ) — 83 s walkthrough of the live realm |
